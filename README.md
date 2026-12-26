@@ -14,7 +14,6 @@ This unified repository merges all three architectural layers into a single zero
 ```bash
 npm install
 npx wrangler login
-npx wrangler d1 create beemax-db # Copy database_id into wrangler.toml
 npm run db:migrate:remote
 npm run deploy
 ```

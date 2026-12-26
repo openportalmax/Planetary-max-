@@ -1,5 +1,5 @@
 import { DurableObject } from "cloudflare:workers";
-import { ZeroCopyMemoryPool } from "../kernel/memory";
+import { ZeroCopyMemoryPool } from "./memory";
 
 export interface Env {
   BEEMAX_MESH_STATE: DurableObjectNamespace;

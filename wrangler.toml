@@ -26,6 +26,6 @@ new_sqlite_classes = ["CognitiveNodeActor"]
 # ----------------------------------------------------------------------------
 [[d1_databases]]
 binding = "DB"
-database_name = "beemax-db"
-database_id = "REPLACE_WITH_YOUR_CLOUDFLARE_D1_DATABASE_ID"
-migrations_dir = "src/database"
+database_name = "max-internet-db"
+database_id = "504a588e-5a62-4e56-9ae9-9529fe56d923"
+migrations_dir = "migrations"
