@@ -9,6 +9,8 @@ ENVIRONMENT = "production"
 PROTOCOL_VERSION = "DAT-JURREAUISM-v1"
 PRE_TIER_INDEX = "IDX-PRETIER-001"
 ISOLATE_MEMORY_LIMIT_MB = "128"
+PLANETARY_MODE = "production"
+UMBRELLA_ENFORCEMENT = "true"
 
 # ----------------------------------------------------------------------------
 # 1. DURABLE OBJECTS COGNITIVE MESH (SQLite-Backed ICV Actors)
