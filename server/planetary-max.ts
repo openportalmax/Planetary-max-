@@ -12,6 +12,8 @@ type Bindings = {
   DB: D1Database;
   ASSETS: Fetcher;
   SESSION_KV: KVNamespace;
+  PLANETARY_MODE?: string;
+  UMBRELLA_ENFORCEMENT?: string;
   QAL_SECRET?: string;
   PROVENANCE_SECRET?: string;
 };
